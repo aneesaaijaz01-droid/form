@@ -120,7 +120,7 @@ h2 {
  display: flex;
  align-items: center;
  gap: 6px;
-} */
+}  */
 
 
 .info-icon{
@@ -204,6 +204,7 @@ h2 {
   cursor: pointer;
   border: 1px solid #ddd;
   position: relative;
+  
 }
 
 .upload-box input[type="file"] {
@@ -213,14 +214,15 @@ h2 {
   height: 100%;
   cursor: pointer;
 }
-
+/* 
 .plus-icon {
-  font-size: 28px;
+  font-size: 30px;
   color: #333;
-  pointer-events: none; 
-}
+  pointer-events: none;
+  align-items: center;
+} */
 
-.note {
+ .note {
   background: #6c7a89;
   color: white;
   padding: 6px 10px;
@@ -230,5 +232,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 6px;
-  width: fit-content;
-}
+  
+ 
+
+} 
